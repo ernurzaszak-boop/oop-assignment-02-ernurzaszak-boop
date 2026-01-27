@@ -27,8 +27,8 @@ public class TestTask3 {
 
         System.out.println("Sum:" + totalSum);
         System.out.println("Product:" + totalProduct);
-        System.out.println("largest and smallest rationals: " + arr[99] + " " + arr[0]);
-        System.out.println("Difference between largest and smallest rationals: " + arr[99].subtract(arr[0]) + "\nDivision between largest and smallest rationals: " + arr[99].divide(arr[0]));
+        System.out.println("largest & smallest rationals: " + arr[99] + " " + arr[0]);
+        System.out.println("Difference between largest & smallest rationals: " + arr[99].subtract(arr[0]) + "\nDivision between largest & smallest rationals: " + arr[99].divide(arr[0]));
     }
 
     public static void sortRationals(Rational[] arr) {

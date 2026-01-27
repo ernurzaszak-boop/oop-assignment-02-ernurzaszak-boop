@@ -40,7 +40,7 @@ public class Circle extends PlanarShape {
 
     @Override
     public String toString() {
-        return "Color:" + getColor() + ", Filled:" + getFilled() + ", Created:" + getDateCreated() + ", Center of Circle:" + getX() + ", " + getY() + ", Radius: " + r;
+        return "Color:" + getColor() + ",  Filled:" + getFilled() + ", Created:" + getDateCreated() + ", Center of Circle:" + getX() + ", " + getY() + ", Radius: " + r;
     }
 
     @Override

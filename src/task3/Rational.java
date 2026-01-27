@@ -37,7 +37,7 @@ public class Rational extends Number implements Comparable<Rational> {
 
     public Rational(long num, long den) {
         if (den == 0) {
-            throw new IllegalArgumentException("Denominator cannot be zero");
+            throw new IllegalArgumentException("Denominator cannot be 0");
         }
         long g = gcd(Math.abs(num), Math.abs(den));
         this.num = num / g;
@@ -92,7 +92,7 @@ public class Rational extends Number implements Comparable<Rational> {
 
     public Rational divide(Rational other) {
         if (other.num == 0) {
-            throw new ArithmeticException("Division by zero rational number");
+            throw new ArithmeticException("Division by 0 rational number");
         }
         long n = this.num * other.den;
         long d = this.den * other.num;

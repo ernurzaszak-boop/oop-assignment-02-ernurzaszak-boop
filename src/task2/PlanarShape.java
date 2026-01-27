@@ -52,7 +52,7 @@ public abstract class PlanarShape extends Shape {
 
     @Override
     public String toString() {
-        return "PlanarShape{" + "color:" + getColor() + ", filled:" + getFilled() + ",Created:" + getDateCreated() + ", x=" + xPos + ", y=" + yPos + '}';
+        return "PlanarShape{" + "color:" +  getColor() + ", filled:" + getFilled() + ",Created:" + getDateCreated() + ", x=" + xPos + ", y=" + yPos + '}';
     }
 
     @Override

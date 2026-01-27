@@ -57,7 +57,7 @@ public class Rectangle extends PlanarShape {
 
     @Override
     public String toString() {
-        return "Color:" + getColor() + ", Filled:" + getFilled() + ", Created:" + getDateCreated() + ", Center of Rectangle:" + getX() + "," + getY() + "\n Width:" + getWidth() + "\n Height:" + getHeight();
+        return "Color:" + getColor() +  ", Filled:" + getFilled() + ", Created:" + getDateCreated() + ", Center of Rectangle:" + getX() + "," + getY() + "\n Width:" + getWidth() + "\n Height:" + getHeight();
     }
 
     @Override

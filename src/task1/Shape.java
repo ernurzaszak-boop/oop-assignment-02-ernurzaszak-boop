@@ -50,7 +50,7 @@ public class Shape {
 
     @Override
     public String toString() {
-        return "Shape{" + "color='" + clr + '\'' + ", filled=" + isFilled + ", dataCreated=" + createdAt + '}';
+        return "Shape{" +  "color='" + clr + '\'' + ", filled=" + isFilled + ", dataCreated=" + createdAt + '}';
     }
 
     public String getType() {
