@@ -15,14 +15,14 @@ public class TestTask1 {
             switch (type) {
                 case 0:
                     boolean isFilled = rnd.nextBoolean();
-                    String[] clrArr = {"red", "blue", "yellow", "purple", "orange"};
+                    String[] clrArr = {"Red", "Blue", "Yellow", "Purple", "Orange"};
                     String clr = clrArr[rnd.nextInt(clrArr.length)];
                     arr[idx] = new Shape(clr, isFilled);
                     break;
 
                 case 1:
                     boolean cFilled = rnd.nextBoolean();
-                    String[] cColors = {"cyan", "magenta", "pink", "brown", "white"};
+                    String[] cColors = {"Cyan", "Magenta", "Pink", "Brown", "White"};
                     String cClr = cColors[rnd.nextInt(cColors.length)];
                     double r = 1 + rnd.nextDouble();
                     arr[idx] = new Circle(cClr, cFilled, r);
@@ -30,7 +30,7 @@ public class TestTask1 {
 
                 case 2:
                     boolean rFilled = rnd.nextBoolean();
-                    String[] rColors = {"black", "white", "gray", "brown", "purple"};
+                    String[] rColors = {"Black", "White", "Gray", "Brown", "Purple"};
                     String rClr = rColors[rnd.nextInt(rColors.length)];
                     double h = 1 + rnd.nextDouble();
                     double w = 1 + rnd.nextDouble();
@@ -38,8 +38,6 @@ public class TestTask1 {
                     break;
             }
         }
-
-
 
         for (int i = 0; i < arr.length; i++) {
             if (arr[i].getType().equals("Shape")) {

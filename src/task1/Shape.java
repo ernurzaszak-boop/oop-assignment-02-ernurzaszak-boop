@@ -12,45 +12,39 @@ public class Shape {
         this.createdAt = new java.util.Date();
     }
 
-
-
-
     public Shape(String clr, boolean isFilled) {
         this.clr = clr;
         this.isFilled = isFilled;
         this.createdAt = new java.util.Date();
     }
 
-
-
     public String getColor() {
         return clr;
     }
-
 
     public void setColor(String clr) {
         this.clr = clr;
     }
 
-
     public boolean getFilled() {
         return isFilled;
     }
-
 
     public void setFilled(boolean isFilled) {
         this.isFilled = isFilled;
     }
 
-
     public java.util.Date getDateCreated() {
         return createdAt;
     }
 
-
     @Override
     public String toString() {
-        return "Shape{" +  "color='" + clr + '\'' + ", filled=" + isFilled + ", dataCreated=" + createdAt + '}';
+        return "Shape{" +
+                "color='" + clr + '\'' +
+                ", filled=" + isFilled +
+                ", dataCreated=" + createdAt +
+                '}';
     }
 
     public String getType() {

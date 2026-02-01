@@ -31,7 +31,9 @@ public class Circle extends Shape {
 
     @Override
     public String toString() {
-        return "Circle{" +  "radius=" + rValue + '}';
+        return "Circle{" +
+                "radius=" + rValue +
+                '}';
     }
 
     @Override
